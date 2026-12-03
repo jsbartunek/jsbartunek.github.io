@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Josef's Ballistics | Bullet Stability &amp; Ballistic Calculators</title>
+<meta name="description" content="Free calculators for hunters and handloaders: bullet stability and twist rate, and external ballistics with bullet drop, wind drift, energy and zero range.">
+<link rel="canonical" href="https://jsbartunek.github.io/">
+<meta name="author" content="Josef Ström Bartůněk">
+<meta property="og:site_name" content="Josef's Ballistics">
+<meta property="og:title" content="Josef's Ballistics">
+<meta property="og:description" content="Free calculators for hunters and handloaders: bullet stability and twist rate, and external ballistics with bullet drop, wind drift, energy and zero range.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jsbartunek.github.io/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Josef's Ballistics",
+  "alternateName": ["Josef's Ballistics Calculators", "jsbartunek.github.io"],
+  "url": "https://jsbartunek.github.io/"
+}
+</script>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23f5f4f0'/><path d='M3 24 Q10 6 29 10' stroke='%238a6000' stroke-width='2.5' fill='none' stroke-linecap='round'/><circle cx='29' cy='10' r='2.5' fill='%238a6000'/><line x1='3' y1='24' x2='29' y2='24' stroke='%23d8d4cc' stroke-width='1'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f5f4f0; --surface: #ffffff; --border: #d8d4cc; --border2: #e4e0d8;
+    --text: #1a1a1a; --muted: #7a7060; --accent: #8a6000;
+    --mono: 'IBM Plex Mono', monospace; --sans: 'IBM Plex Sans', sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0d0f12; --surface: #13161b; --border: #252a32; --border2: #1e2229;
+            --text: #c8cdd6; --muted: #5a6172; --accent: #e8c36a; }
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--text); font-family: var(--sans); font-size: 15px; line-height: 1.6; min-height: 100vh; }
+  main { max-width: 860px; margin: 0 auto; padding: 48px 24px 64px; }
+  header { background: var(--surface); border: 1px solid var(--border); border-radius: 3px; padding: 18px 22px; margin-bottom: 24px; }
+  h1 { font-family: var(--mono); font-size: 22px; font-weight: 600; color: var(--accent); letter-spacing: .05em; }
+  header p { font-family: var(--mono); font-size: 13px; color: var(--muted); margin-top: 4px; }
+  .tools { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  @media (max-width: 640px) { .tools { grid-template-columns: 1fr; } main { padding: 24px 14px 48px; } }
+  .tool { display: block; background: var(--surface); border: 1px solid var(--border); border-radius: 3px; padding: 20px 22px; text-decoration: none; color: var(--text); transition: border-color .15s; }
+  .tool:hover, .tool:focus-visible { border-color: var(--accent); outline: none; }
+  .tool h2 { font-family: var(--mono); font-size: 15px; font-weight: 600; color: var(--accent); letter-spacing: .04em; margin-bottom: 2px; }
+  .tool .sub { font-family: var(--mono); font-size: 12px; color: var(--muted); margin-bottom: 10px; }
+  .tool p { font-size: 14px; }
+  .tool .go { display: inline-block; margin-top: 12px; font-family: var(--mono); font-size: 12px; color: var(--accent); }
+  .about { margin-top: 24px; font-size: 14px; color: var(--text); }
+  footer { margin-top: 32px; padding-top: 14px; border-top: 1px solid var(--border2); font-family: var(--mono); font-size: 11px; color: var(--muted); }
+  footer a { color: var(--accent); text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>JOSEF'S BALLISTICS</h1>
+    <p>Free calculators for hunters and handloaders</p>
+  </header>
+
+  <div class="tools">
+    <a class="tool" href="https://jsbartunek.github.io/josefs-stability-calculator/">
+      <h2>Stability Calculator</h2>
+      <div class="sub">Bullet Stability &amp; Twist Rate Calculator</div>
+      <p>Find out whether a bullet will be stable in your barrel and which twist rate it needs. Gyroscopic stability factor (Sg) by the Miller twist rule, with polymer tip correction, BC loss, spin drift and the effect of cold weather and altitude.</p>
+      <span class="go">Open the stability calculator ↗</span>
+    </a>
+    <a class="tool" href="https://jsbartunek.github.io/josefs-external-ballistics/">
+      <h2>External Ballistics</h2>
+      <div class="sub">Ballistic &amp; Bullet Drop Calculator</div>
+      <p>Bullet drop, wind drift, velocity and energy for your load. Finds the best zero range for a vital zone (MPBR) or from a measured hit, and shows how hunting day weather and powder temperature move the point of impact. Includes Swedish hunt classes.</p>
+      <span class="go">Open the ballistics calculator ↗</span>
+    </a>
+  </div>
+
+  <p class="about">Both tools are developed by a Czech-Swedish hunter and handloader, with the focus on what the numbers mean in practice. They are checked against JBM Ballistics, the Berger Twist Rate Calculator and QuickTARGET, and the formulas and references are shown in each tool.</p>
+
+  <footer>
+    © 2026 Josef Ström Bartůněk · Free and open source on <a href="https://github.com/jsbartunek">GitHub</a>
+  </footer>
+</main>
+</body>
+</html>
